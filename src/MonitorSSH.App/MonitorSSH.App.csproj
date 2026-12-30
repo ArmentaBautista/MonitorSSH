@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>MonitorSSH</AssemblyName>
+    <RootNamespace>MonitorSSH.App</RootNamespace>
+    <ApplicationIcon>Recursos\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <Version>1.0.0</Version>
+    <Product>MonitorSSH</Product>
+    <AssemblyTitle>MonitorSSH</AssemblyTitle>
+    <Description>Monitor de ejecución de PowerShell y tráfico SSH saliente</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MonitorSSH.Core\MonitorSSH.Core.csproj" />
+    <EmbeddedResource Include="Recursos\app.ico" LogicalName="MonitorSSH.app.ico" />
+  </ItemGroup>
+
+</Project>
